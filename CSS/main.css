@@ -34,6 +34,15 @@ span {
     text-align: center;
     line-height: 200%
 }
+.bottomText {
+    color: black;
+    font-family: 'Silkscreen', cursive;
+    font-size: 16px;
+    position: absolute;
+    bottom: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+  }  
 .logo {
     size: 15%;
     display: block;
