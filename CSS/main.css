@@ -34,15 +34,6 @@ span {
     text-align: center;
     line-height: 200%
 }
-.bottomText {
-    color: rgb(180, 181, 126);
-    font-family: 'Silkscreen', cursive;
-    font-size: 16px;
-    bottom: 10px;
-    position: -webkit-sticky;
-    position: sticky;
-    top: 100;
-  }  
 .logo {
     size: 15%;
     display: block;
