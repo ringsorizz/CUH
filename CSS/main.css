@@ -33,8 +33,6 @@ span {
     text-decoration: none;
     text-align: center;
     line-height: 200%
-    animation-name fadeIn1
-    animation-duration 4s
 }
 .logo {
     size: 15%;
@@ -43,8 +41,3 @@ span {
     margin-right: auto;
     margin-top: 50px;
 }
-
-@keyframes fadeIn1 {
-    0% { opacity: 0; }
-    100% { opacity: 1; }
-  }
