@@ -41,3 +41,8 @@ span {
     margin-right: auto;
     margin-top: 50px;
 }
+
+@keyframes fadeIn1 {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
