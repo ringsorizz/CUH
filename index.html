@@ -10,6 +10,12 @@
 		<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="CSS/main.css">
 	</head>
+	<script>
+  window.addEventListener("beforeunload", function (e) {
+    e.preventDefault();
+    e.returnValue = "Are you sure you want to leave? You might lose your game progress.";
+  });
+</script>
 	<body>
 		<img class="logo" src="Binaries/Images/Logo.png" alt="Error - 404">
 		<div class="game-selection">
